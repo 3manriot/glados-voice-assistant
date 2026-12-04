@@ -1,4 +1,4 @@
-FROM rhasspy/wyoming-piper:2.5.4
+FROM rhasspy/wyoming-piper:2.5.5
 
 WORKDIR /app
 
